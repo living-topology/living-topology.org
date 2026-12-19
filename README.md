@@ -7,4 +7,4 @@ The files served at https://living-topology.org. They are built by the project's
 - Code: GNU Affero General Public License, version 3 (`LICENSE`).
 - The project is strictly non-commercial. Material from others keeps its own terms, stated where it appears.
 
-© 2026 the macro-symbiosis project
+the macro-symbiosis project, 2026
