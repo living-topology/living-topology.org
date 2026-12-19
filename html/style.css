@@ -1,5 +1,5 @@
 /* Living Topology: holding page. */
-:root { color-scheme: light dark; --ink: #1d2b24; --paper: #f7f5ef; --muted: #5b6b62; --link: #2f5d46; }
+:root { color-scheme: light dark; --ink: #1d2b24; --paper: #f7f5ef; --muted: #49564f; --link: #2e5b44; }
 @media (prefers-color-scheme: dark) { :root { --ink: #e6ebe7; --paper: #141a17; --muted: #9aa8a0; --link: #9cc9ae; } }
 html { background: var(--paper); color: var(--ink); }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font: 1.0625rem/1.6 Georgia, "Times New Roman", serif; }
@@ -9,3 +9,4 @@ h2 { font-weight: normal; font-size: 1.25rem; margin: 2rem 0 0.5rem; }
 .status { color: var(--muted); }
 a { color: var(--link); }
 footer { max-width: 38rem; width: 100%; margin: 0 auto; padding: 1.5rem; box-sizing: border-box; color: var(--muted); font-size: 0.875rem; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
